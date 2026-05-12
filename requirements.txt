@@ -1,0 +1,4 @@
+textual>=0.40.0
+requests>=2.31.0
+rich>=13.0.0
+customtkinter>=5.2.0
